@@ -10,6 +10,4 @@ Currently at **Bancolombia** (Latin America's largest bank), on the Sucursal Vir
 
 > Most of my production work lives in private repos at a regulated bank, so this profile is intentionally lean. For the full detail of what I've shipped, my [LinkedIn](https://linkedin.com/in/alechavzc) has the complete picture.
 
-**Open to remote contract and full-time roles with US startups.**
-
 Medellín, Colombia · alechavzc@gmail.com · [LinkedIn](https://linkedin.com/in/alechavzc)
